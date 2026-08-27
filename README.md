@@ -36,23 +36,23 @@ Platform: CoCalc
 
 Here is an example of the expected output:
 ```
-Working with field: Finite Field in z2 of size 5^2 
+Working with field: Finite Field of size 11 
 
-Conic C has equation: X^2 + Y^2 + Z^2 with matrix representation:
- [1 0 0]
-[0 1 0]
-[0 0 1]
-Conic D has equation: X^2 - 2*X*Y + Y^2 - 2*Y*Z + Z^2 with matrix representation:
- [1 4 0]
-[4 1 4]
-[0 4 1] 
+Conic C has equation: 3*Y^2 + 4*X*Z + 4*Z^2 with matrix representation:
+ [0 0 2]
+[0 3 0]
+[2 0 4]
+Conic D has equation: X^2 + 3*X*Y + Y^2 + 3*Y*Z + Z^2 with matrix representation:
+ [1 7 0]
+[7 1 7]
+[0 7 1] 
 
-C, D intersect at b_1 = 4 number of F_q-rational points.
-C*, D* intersect at b_2 = 4 number of F_q-rational points.
-E_1:  Elliptic Curve defined by y^2 = x^3 + 3*x^2 + x + 4 over Finite Field in z2 of size 5^2 with trace of Frobenius: 6
-E_2:  Elliptic Curve defined by y^2 = x^3 + x^2 + 2*x + 1 over Finite Field in z2 of size 5^2 with trace of Frobenius: -10
+C, D intersect at b_1 = 1 number of F_q-rational points.
+C*, D* intersect at b_2 = 1 number of F_q-rational points.
+E_1:  Elliptic Curve defined by y^2 = x^3 + 5*x^2 + 5*x + 5 over Finite Field of size 11 with trace of Frobenius: -3
+E_2:  Elliptic Curve defined by y^2 = x^3 + 4*x^2 + 5*x + 4 over Finite Field of size 11 with trace of Frobenius: -5
 
-Number of points external to C and internal to D: 128
-The theorical result is: 128
+Number of points external to C and internal to D: 27
+The theorical result is: 27
 ```
 
