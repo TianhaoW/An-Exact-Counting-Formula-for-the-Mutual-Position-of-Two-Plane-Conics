@@ -4,7 +4,7 @@ This repository contains the SageMath worksheet accompanying the paper:
 
 **An Exact Counting Formula for the Mutual Position of Two Plane Conics**
 Tianhao Wang
-[arXiv link, To be added later]
+[arXiv link](https://arxiv.org/abs/2608.22961)
 
 The worksheet contains the computations to verify Theorem 2.2 in the paper.
 
